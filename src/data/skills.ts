@@ -108,17 +108,17 @@ export const skills: Skill[] = [
 	{
 		name: "IntelliJ",
 		category: "Tools",
-		icon: "devicon-intellij-plain colored",
+		icon: "devicon-intellij-plain",
 	},
 	{
 		name: "PyCharm",
 		category: "Tools",
-		icon: "devicon-pycharm-plain colored",
+		icon: "devicon-pycharm-plain",
 	},
 	{
 		name: "WebStorm",
 		category: "Tools",
-		icon: "devicon-webstorm-plain colored",
+		icon: "devicon-webstorm-plain",
 	},
 ];
 
