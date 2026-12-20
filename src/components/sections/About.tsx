@@ -10,11 +10,12 @@ export default function About() {
 				<h2>Building the foundation for a software engineering career.</h2>
 			</div>
 			<p className="section-body" style={{ fontWeight: 500 }}>
-				I am a Computer Science senior at The University of Texas at Dallas
-				working toward software engineering roles where I can contribute to real
-				products, collaborate with strong teams, and keep improving as an
-				engineer. I am most interested in building reliable applications,
-				learning quickly, and turning ideas into solid implementations.
+
+				I recently graduated from The University of Texas at Dallas with a Bachelor of Science in
+				Computer Science. I am pursuing software engineering opportunities where I can contribute to
+				meaningful products, collaborate with talented teams, and continue growing as an engineer.
+				I am particularly interested in building reliable, intuitive applications, solving complex problems,
+				and transforming ideas into practical, well-engineered solutions.
 			</p>
 		</section>
 	);

@@ -34,9 +34,7 @@ export default function Contact() {
 		<section className="panel contact-panel" id="contact">
 			<div className="contact-intro">
 				<p className="section-label">Contact</p>
-				<h2>
-					Looking for internship and early-career software engineering roles.
-				</h2>
+				<h2>Looking for early-career software engineering roles.</h2>
 				<p>
 					Send me a note or find me elsewhere online. I am most responsive by
 					email, and my projects stay current on GitHub.

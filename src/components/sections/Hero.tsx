@@ -21,11 +21,11 @@ export default function Hero() {
 
 			<div className="hero-inner">
 				<div className="hero-copy">
-					<p className="eyebrow">Computer Science Student — UT Dallas</p>
+					<p className="eyebrow">B.S. Computer Science, UT Dallas</p>
 					<h1>{NAME}</h1>
 					<p className="hero-subtitle">
-						CS Senior pursuing software engineering opportunities. Building
-						reliable applications and growing through real-world experience.
+						I build reliable applications and am looking for my next software
+						engineering opportunity.
 					</p>
 					<div className="hero-actions">
 						<Button onClick={() => scrollToSection("contact")}>
