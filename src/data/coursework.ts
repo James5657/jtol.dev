@@ -51,7 +51,7 @@ export const coursework: Coursework[] = [
 	{
 		code: "CS 4390",
 		title: "Computer Networks",
-        area: "Systems",
+		area: "Systems",
 		year: 2026,
-	}
+	},
 ];
