@@ -42,4 +42,16 @@ export const coursework: Coursework[] = [
 		area: "Delivery",
 		year: 2024,
 	},
+	{
+		code: "CS 4365",
+		title: "Artificial Intelligence",
+		area: "Core CS",
+		year: 2026,
+	},
+	{
+		code: "CS 4390",
+		title: "Computer Networks",
+        area: "Systems",
+		year: 2026,
+	}
 ];
